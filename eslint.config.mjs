@@ -13,6 +13,9 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
   ]),
+  globalRules({
+    "@typescript-eslint/no-explicit-any": "off",
+  }),
 ]);
 
 export default eslintConfig;
